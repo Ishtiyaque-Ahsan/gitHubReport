@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: githubReport
+  cache:
+    type: simple
+
+server:
+  port: 8095
+
+github:
+  base-url: https://api.github.com
+  token: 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
+
+
+
+  ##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
